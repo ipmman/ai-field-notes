@@ -1,0 +1,14 @@
+# ai-field-notes
+
+> Practical AI engineering notes by Joe Yeh, documenting experiments, failures, and the trade-offs behind engineering decisions.
+
+Use these notes when debugging a problem, evaluating an approach, or deciding what to try next. Findings reflect the specific models, environments, and constraints described in each article.
+
+Code examples are sanitized pseudocode. This repository does not include runnable implementations or benchmark reproduction scripts.
+
+Each article is available in English (original) and Traditional Chinese (translation).
+
+## Articles
+
+- [Architecture Over Prompt Engineering: Shipping Structured Output With 4B–9B Models (EN)](articles/01-architecture-over-prompt-small-models/en.md): Relevant when small LLMs produce unreliable structured output despite prompt tuning. Covers splitting model calls, filtering inputs in code, keyword-based fallbacks, and explicit JSON templates. Tested locally with MedGemma 1.0/1.5 4B and Qwen3.5 9B via Ollama.
+- [架構設計優先：用 4B–9B 小模型實作結構化輸出（繁中）](articles/01-architecture-over-prompt-small-models/zh-tw.md): 適用於小型語言模型經過提示詞調整後，仍無法穩定產生結構化輸出的情境。涵蓋拆分模型呼叫、以程式過濾輸入、關鍵字備援機制與明確的 JSON 範本。使用 Ollama 在本機測試 MedGemma 1.0/1.5 4B 與 Qwen3.5 9B。
