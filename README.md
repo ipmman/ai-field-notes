@@ -37,3 +37,9 @@ Conventions:
 ## About
 
 I'm Joe Yeh, an AI engineer focused on computer vision and NLP, with hands-on experience building multimodal RAG systems. I still remember when attention mechanisms were being paired with LSTMs and Transformers were just emerging. It's been a joy to watch the field evolve and to grow alongside it.
+
+## License
+
+All content in this repository is licensed under [CC BY-NC-SA 4.0](LICENSE) (Attribution-NonCommercial-ShareAlike 4.0 International).
+
+You're welcome to apply the ideas, methods, and findings from these notes in your own research or commercial products. Please ask for permission before reusing the articles or figures for commercial purposes, such as in paid courses, subscription newsletters, or paid ebooks.
